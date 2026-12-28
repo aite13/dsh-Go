@@ -1,5 +1,6 @@
 name: iOS unsigned build
 
+# Builds the unsigned release IPA on a macOS runner (no signing).
 on:
   push:
     branches: [main]
